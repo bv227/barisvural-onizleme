@@ -1,0 +1,32 @@
+name: Unpack preview binaries
+on:
+  push:
+    paths:
+      - binaries.tar.b64
+      - .github/workflows/unpack-binaries.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Unpack Hakkımda portraits, clean payload, sync gh-pages
+        run: |
+          set -euo pipefail
+          base64 -d binaries.tar.b64 | tar -xf -
+          rm -f binaries.tar.b64
+          rm -f .github/workflows/unpack-binaries.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status
+          git commit -m "Add Hakkımda greenhouse portrait assets and remove unpack payload"
+          git push origin HEAD:main
+          git branch -f gh-pages HEAD
+          git push origin gh-pages
