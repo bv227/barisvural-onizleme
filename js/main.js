@@ -42,7 +42,7 @@
     }, 3400);
   }
 
-  var pending = "Bu bağlantı henüz eklenmedi. Adres js/config.js dosyasında.";
+  var pending = "Bu bağlantı henüz eklenmedi.";
 
   function bindLink(el, url) {
     if (!el) return;
@@ -79,7 +79,7 @@
       mail.href = "#iletisim";
       mail.addEventListener("click", function (event) {
         event.preventDefault();
-        showNote("E-posta henüz yazılmadı. js/config.js içindeki contactEmail alanını doldurun.");
+        showNote("E-posta henüz yazılmadı.");
       });
     }
   }
