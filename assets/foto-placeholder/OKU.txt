@@ -1,0 +1,10 @@
+Bu klasör portre ve diğer gerçek fotoğraflar içindir.
+
+Buraya kendi çektiğiniz dosyayı koyun, örneğin:
+
+    assets/foto-placeholder/portre.jpg
+
+Sonra index.html içinde "FOTOĞRAF YERİ" yorumunu açıp
+img etiketinin yolunu bu dosyaya çevirin. Yer tutucu yazıyı silin.
+
+Yapay zekâ ile üretilmiş yüz kullanmayın.
