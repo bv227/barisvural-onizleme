@@ -887,9 +887,16 @@ code {
   font-style: italic;
 }
 
-.book--dergi .track-links {
+.book--dergi .track-links,
+.book--oz .track-links {
   justify-content: center;
   margin-top: 0.95rem;
+}
+
+.book--oz .track-links--more {
+  margin-top: 0.4rem;
+  font-size: 0.55rem;
+  letter-spacing: 0.16em;
 }
 
 .book__credit {
