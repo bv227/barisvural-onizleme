@@ -14,8 +14,8 @@
  * youtubeEmbedSrc   örnek: https://www.youtube-nocookie.com/embed/VIDEO_ID
  */
 window.SITE_CONFIG = {
-  spotifyArtistUrl: "PLACEHOLDER_SPOTIFY_ARTIST_URL",
-  youtubeChannelUrl: "PLACEHOLDER_YOUTUBE_CHANNEL_URL",
+  spotifyArtistUrl: "https://open.spotify.com/artist/0xzJYMAcGgUirXM0iGLzw0",
+  youtubeChannelUrl: "https://www.youtube.com/@BarisWural",
   contactEmail: "PLACEHOLDER_EMAIL",
   spotifyEmbedSrc: "PLACEHOLDER_SPOTIFY_EMBED_SRC",
   youtubeEmbedSrc: "PLACEHOLDER_YOUTUBE_EMBED_SRC"
