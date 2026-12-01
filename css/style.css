@@ -605,6 +605,10 @@ body.nav-open { overflow: hidden; }
   letter-spacing: -0.035em;
 }
 
+#hakkimda .section-head h2 {
+  max-width: 18ch;
+}
+
 .prose { max-width: 36rem; }
 .prose p { margin: 0 0 1.15rem; }
 
